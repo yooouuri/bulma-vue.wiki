@@ -19,7 +19,7 @@ See https://buefy.org/documentation/start
 - [ ] Numberinput
 - [ ] Radio
 - [ ] Rate
-- [ ] Select
+- [x] Select
 - [ ] Slider
 - [ ] Switch
 - [ ] Taginput
