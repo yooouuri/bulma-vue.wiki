@@ -30,7 +30,7 @@ See https://buefy.org/documentation/start
 - [ ] Loading
 - [ ] Menu
 - [ ] Message
-- [ ] Modal
+- [x] Modal
 - [ ] Navbar
 - [ ] Notification
 - [ ] Pagination
