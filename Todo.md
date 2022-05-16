@@ -40,7 +40,7 @@ See https://buefy.org/documentation/start
 - [ ] Snackbar
 - [ ] Steps
 - [ ] Table
-- [ ] Tabs
+- [x] Tabs
 - [ ] Tag
 - [ ] Toast
 - [ ] Tooltip
