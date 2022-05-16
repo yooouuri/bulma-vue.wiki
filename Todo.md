@@ -2,7 +2,7 @@ See https://buefy.org/documentation/start
 
 ## UI Components
 
-- [ ] Breadcrumb
+- [x] Breadcrumb
 - [x] Button
 - [ ] Carousel
 - [ ] Collapse
